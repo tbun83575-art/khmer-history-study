@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="km">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>QCM ប្រវត្តិវិទ្យាថ្នាក់ទី១២</title>
+  <link href="https://fonts.googleapis.com/css2?family=Battambang:wght@400;700&family=Moul&display=swap" rel="stylesheet">
+  <style>
+    :root{--red:#761b2a;--gold:#d7ad50;--cream:#fffaf0;--ink:#342d29}*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:18px;font-family:Battambang,sans-serif;color:var(--ink);background:linear-gradient(140deg,#f8efdc,#f7f3e8,#efe5d2)}.page{width:min(1180px,100%);margin:auto}.top{display:flex;justify-content:space-between;margin-bottom:12px}.top a{color:var(--red);text-decoration:none;font-weight:700}.frame{border:2px solid var(--gold);border-radius:20px;background:var(--cream);padding:8px;box-shadow:0 16px 42px #41182226}.mast{padding:18px 24px;color:white;background:linear-gradient(110deg,#4b1422,var(--red));}.mast h1{margin:0;color:#f5df9b;font-family:Moul,serif;line-height:1.8}.grid{display:block;padding:20px}.panel{padding:18px;border:1px solid #e5d7b7;border-radius:15px;background:white}.question{padding:14px;border-left:4px solid var(--gold);background:#fbf5e8;font-size:1.05rem;font-weight:700;line-height:1.8}.answers{display:grid;gap:9px}.answer{display:flex;gap:10px;padding:11px;border:1px solid #dfd6c6;border-radius:10px;background:white;text-align:left;font-family:inherit;color:var(--ink);cursor:pointer}.answer:hover,.answer.selected{border:2px solid #254a70;background:#eef4fa}.letter{display:grid;width:28px;height:28px;place-items:center;border-radius:50%;color:var(--red);background:#fff8e4;font-weight:700}.nav{display:flex;justify-content:space-between;margin-top:14px}.btn{padding:8px 15px;border:1px solid var(--red);border-radius:9px;color:var(--red);background:white;font-weight:700;cursor:pointer}.primary{color:white;background:var(--red)}.map{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;margin-top:14px}.map button{min-height:34px;border:1px solid #d9cfba;border-radius:7px;background:white}.map button.done{background:#eaf5ed}.map button.now{outline:2px solid var(--gold)}.results{display:none}.result{padding:14px;margin:10px 0;border:1px solid #e5d7b7;border-left:4px solid #23734c;border-radius:10px}.wrong{border-left-color:#a83333}.hidden{display:none!important}@media(max-width:800px){.map{grid-template-columns:repeat(6,1fr)}}@media(max-width:520px){body{padding:8px}.grid{padding:10px}.panel{padding:12px}.nav{flex-direction:column;gap:8px}.map{grid-template-columns:repeat(5,1fr)}}
+  </style>
+</head>
+<body><main class="page"><div class="top"><b style="color:#761b2a">វេទិកាសិក្សាខ្មែរ</b><a href="index.htm">← ត្រឡប់ទៅផ្ទាំងដើមវិញ</a></div><div class="frame"><header class="mast"><h1>វិញ្ញាសា QCM ប្រវត្តិវិទ្យាថ្នាក់ទី១២</h1></header><div class="grid"><section><div class="panel" id="exam"><h2 class="question" id="question"></h2><div class="answers" id="answers"></div><div class="nav"><button class="btn" id="prev">← មុន</button><button class="btn" id="next">បន្ទាប់ →</button></div><div class="map" id="map"></div><div style="text-align:right;margin-top:12px"><button class="btn primary" id="submit">ដាក់បញ្ចប់ការប្រឡង</button></div></div><div class="panel results" id="results"><h2 style="color:#761b2a;font-family:Moul,serif">លទ្ធផលប្រឡង</h2><p id="score"></p><div id="review"></div><button class="btn primary" id="restart">ប្រឡងម្ដងទៀត</button></div></section></div></div></main>
+  <script>
+  const questions=[
+    {q:"តើកម្ពុជាស្ថិតក្រោមអាណាព្យាបាលបារាំងជាផ្លូវការនៅថ្ងៃណា?",a:["១១ សីហា ១៨៦៣","១៧ មិថុនា ១៨៨៤","៩ វិច្ឆិកា ១៩៥៣","២៣ មីនា ១៩០៧"],c:0,e:"កម្ពុជាស្ថិតក្រោមអាណាព្យាបាលបារាំងជាផ្លូវការនៅថ្ងៃទី១១ ខែកសីហា ឆ្នាំ១៨៦៣។"},
+    {q:"របបសង្គមរាស្ត្រនិយមដឹកនាំដោយនរណា?",a:["ព្រះបាទនរោត្តមសីហនុ","លន់ នល់","ព្រះបាទអង្គឌួង","បារាំង"],c:0,e:"របបសង្គមរាស្ត្រនិយមដឹកនាំដោយព្រះបាទនរោត្តមសីហនុ ចាប់ពីឆ្នាំ១៩៥៥ ដល់១៩៧០។"},
+    {q:"រដ្ឋប្រហារណ៍ថ្ងៃទី១៨ មីនា ១៩៧០ ប្តូរកម្ពុជាទៅជារបបអ្វី?",a:["សាធារណរដ្ឋខ្មែរ","អាណានិគមបារាំង","ព្រះរាជាណាចក្រ","សាធារណរដ្ឋប្រជាមានិត"],c:0,e:"រដ្ឋប្រហារនៅថ្ងៃទី១៨ មីនា ១៩៧០ នាំទៅការបង្កើតសាធារណរដ្ឋខ្មែរ។"},
+    {q:"តើរបបកម្ពុជាប្រជាធិបតេយ្យចាប់កំណើតនៅថ្ងៃណា?",a:["១៧ មេសា ១៩៧៥","៩ តុលា ១៩៧០","៧ មករា ១៩៧៩","២៣ មីនា ១៩៧០"],c:0,e:"របបកម្ពុជាប្រជាធិបតេយ្យចាប់កំណើតនៅថ្ងៃទី១៧ ខែមេសា ឆ្នាំ១៩៧៥។"},
+    {q:"រដ្ឋសាធារណរដ្ឋប្រជាមានិតកម្ពុជាបង្កើតនៅថ្ងៃណា?",a:["៧ មករា ១៩៧៩","២៤ កញ្ញា ១៩៩៣","១៧ មេសា ១៩៧៥","១៤ ធ្នូ ១៩៥៥"],c:0,e:"រដ្ឋសាធារណរដ្ឋប្រជាមានិតកម្ពុជាបង្កើតនៅថ្ងៃទី៧ ខែមករា ឆ្នាំ១៩៧៩។"},
+    {q:"ការបោះឆ្នោតរៀបចំដោយ UNTAC កើតឡើងនៅពេលណា?",a:["ឧសភា ១៩៩៣","កញ្ញា ១៩៩៣","មេសា ១៩៧៥","មករា ១៩៧៩"],c:0,e:"UNTAC បានរៀបចំការបោះឆ្នោតនៅខែឧសភា ឆ្នាំ១៩៩៣។"},
+    {q:"តើរដ្ឋកម្ពុជាបានទទួលឯករាជ្យពេញលេញនៅថ្ងៃណា?",a:["៩ វិច្ឆិកា ១៩៥៣","១៨ មីនា ១៩៧០","១៧ មេសា ១៩៧៥","២៤ កញ្ញា ១៩៩៣"],c:0,e:"កម្ពុជាទទួលឯករាជ្យពេញលេញនៅថ្ងៃទី៩ ខែវិច្ឆិកា ឆ្នាំ១៩៥៣។"},
+    {q:"នយោបាយអព្យាក្រឹតមានន័យដូចម្តេច?",a:["មិនចូលបក្សសម្ព័ន្ធណាមួយ","ជាប់បក្សសេរី","ជាប់បក្សកុម្មុយនីស្ត","គ្រប់គ្រងដោយបរទេស"],c:0,e:"នយោបាយអព្យាក្រឹតមានន័យថាមិនចូលបក្សសម្ព័ន្ធនយោបាយសេរី ឬកុម្មុយនីស្ត។"},
+    {q:"ខ្មែរក្រហមចូលកាន់កាប់ភ្នំពេញនៅថ្ងៃណា?",a:["១៧ មេសា ១៩៧៥","៧ មករា ១៩៧៩","១៨ មីនា ១៩៧០","២៤ កញ្ញា ១៩៩៣"],c:0,e:"ខ្មែរក្រហមចូលកាន់កាប់ភ្នំពេញនៅថ្ងៃទី១៧ ខែមេសា ឆ្នាំ១៩៧៥។"},
+    {q:"តើកិច្ចព្រមព្រៀងសន្តិភាពទីក្រុងប៉ារីសចុះនៅថ្ងៃណា?",a:["២៣ តុលា ១៩៩១","១៤ ធ្នូ ១៩៥៥","១៧ មិថុនា ១៨៨៤","២៩ សីហា ១៩៥៣"],c:0,e:"កិច្ចព្រមព្រៀងសន្តិភាពទីក្រុងប៉ារីសចុះហត្ថលេខានៅថ្ងៃទី២៣ ខែតុលា ឆ្នាំ១៩៩១។"}
+  ];
+  let i=0,selected=Array(questions.length).fill(null);
+  function kh(n){return String(n).replace(/[0-9]/g,d=>"០១២៣៤៥៦៧៨៩"[d])}
+  function show(){
+    const q=questions[i];document.getElementById("question").textContent=(i+1)+". "+q.q;
+    const box=document.getElementById("answers");box.innerHTML="";
+    q.a.forEach((t,n)=>{const b=document.createElement("button");b.type="button";b.className="answer"+(selected[i]===n?" selected":"");b.innerHTML='<span class="letter">'+["ក","ខ","គ","ឃ"][n]+'</span><span>'+t+"</span>";b.onclick=()=>{selected[i]=n;show();updateMap()};box.append(b)});
+    document.getElementById("prev").disabled=i===0;document.getElementById("next").disabled=i===questions.length-1;updateMap();
+  }
+  function updateMap(){const m=document.getElementById("map");m.innerHTML="";questions.forEach((_,n)=>{const b=document.createElement("button");b.textContent=kh(n+1);if(selected[n]!=null)b.className="done";if(n===i)b.className=(b.className+" now").trim();b.onclick=()=>{i=n;show()};m.append(b)})}
+  document.getElementById("prev").onclick=()=>{if(i>0)i--;show()};
+  document.getElementById("next").onclick=()=>{if(i<questions.length-1)i++;show()};
+  document.getElementById("restart").onclick=()=>{selected=Array(questions.length).fill(null);i=0;document.getElementById("exam").classList.remove("hidden");document.getElementById("results").style.display="none";show()};
+  document.getElementById("submit").onclick=()=>{let score=0,html="";questions.forEach((q,n)=>{const ok=selected[n]===q.c;if(ok)score++;html+='<article class="result '+(ok?'':'wrong')+'"><b>'+q.q+'</b><br>ចម្លើយរបស់អ្នក៖ '+(selected[n]==null?'មិនបានឆ្លើយ':q.a[selected[n]])+'<br><b>ចម្លើយត្រឹមត្រូវ៖ '+q.a[q.c]+'</b><br>'+q.e+'</article>'});document.getElementById("exam").classList.add("hidden");document.getElementById("results").style.display="block";document.getElementById("score").textContent="អ្នកទទួលបាន "+score+" / "+questions.length+" ពិន្ទុ";document.getElementById("review").innerHTML=html};
+  show();
+  </script>
+</body>
+</html>
